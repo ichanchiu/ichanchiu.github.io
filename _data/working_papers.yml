@@ -27,6 +27,7 @@
   status:
     en: Revise and Resubmit
     zh: 修改後再審
+  featured: true
 
 - id: attrition-latency
   section: working-paper
