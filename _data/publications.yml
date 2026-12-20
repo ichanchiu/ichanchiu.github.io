@@ -24,9 +24,9 @@
     en: Accepted
     zh: 已接受
   links:
-    - label: Preprint (PDF)
-      label_zh: 預印本 PDF
-      url: /assets/papers/chiu-et-al-2025-omni-finai-preprint.pdf
+    - label: Accepted manuscript (PDF)
+      label_zh: 接受版 PDF
+      url: /assets/papers/chiu-et-al-2026-omni-finai-accepted.pdf
     - label: SSRN
       url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5004298
     - label: 70B model
