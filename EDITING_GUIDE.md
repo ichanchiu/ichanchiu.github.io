@@ -42,7 +42,7 @@
 - `institution`：服務學校。
 - `research_statement`：首頁的主要研究命題，建議維持一至兩句並同步更新中英文。
 - `summary`：個人研究簡介。
-- `portrait`：保留給未來更換照片使用；目前版面刻意不顯示照片。之後若要啟用，請先上傳新照片並確認版型。
+- `portrait`：關於／About 頁的個人照片。換照片時，把新檔（建議正方形）放到 `assets/images/` 並改這一行的路徑。
 - `email`、`phone`、`office`：聯絡資訊。
 - `links`：ORCID、GitHub、LinkedIn、Hugging Face、系所頁面等連結。
 
