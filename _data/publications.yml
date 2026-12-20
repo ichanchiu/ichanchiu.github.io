@@ -27,8 +27,6 @@
     - label: Accepted manuscript (PDF)
       label_zh: 接受版 PDF
       url: /assets/papers/chiu-et-al-2026-omni-finai-accepted.pdf
-    - label: SSRN
-      url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5004298
     - label: 70B model
       label_zh: 70B 模型
       url: https://huggingface.co/ichanchiu/Llama-3.1-Omni-FinAI-70B
