@@ -44,7 +44,7 @@
 - `summary`：個人研究簡介。
 - `portrait`：關於／About 頁的個人照片。換照片時，把新檔（建議正方形）放到 `assets/images/` 並改這一行的路徑。
 - `email`、`phone`、`office`：聯絡資訊。
-- `links`：ORCID、GitHub、LinkedIn、Hugging Face、系所頁面等連結。
+- `links`：ORCID、Google Scholar、GitHub、LinkedIn、Hugging Face、系所頁面等連結。
 
 只需更改冒號右邊的內容，不要把 `en:`、`zh:`、`links:` 等欄位名稱改掉。
 
