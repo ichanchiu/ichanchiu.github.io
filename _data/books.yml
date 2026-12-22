@@ -1,0 +1,36 @@
+- id: dont-ask-ai-tomorrows-price
+  title: "Don't Ask AI Tomorrow's Price"
+  subtitle: "A Guide to Financial Text Research, Filings, and Look-Ahead Bias"
+  author: "I-Chan Chiu"
+  date_published: "2026-12-21"
+  isbn: "9798154169315"
+  cover: /assets/images/book-dont-ask-ai.webp
+  meta:
+    en: "I-Chan Chiu · 2026 · Paperback and Kindle"
+    zh: "邱翊展著 · 2026 · 英文書 · 平裝與 Kindle"
+  tagline:
+    en: "Stop asking chatbots whether a stock will go up tomorrow. Use AI to check the risks other readers miss."
+    zh: "別再問 AI 明天會不會漲。用 AI 幫你找出別人漏掉的風險。"
+  description:
+    en: "Paste an earnings call transcript into a chatbot and ask if you should buy. It will give you four polished reasons to buy, and it will often skip a drop in profit margins buried in the footnotes. Test that same model on old financial filings, and the results look strong only because the model saw those outcomes during training."
+    zh: "把法說會逐字稿貼進聊天機器人，問它這檔股票能不能買，它往往會順著你的想法給你四個漂亮理由，卻輕輕帶過藏在附註裡的毛利率下滑。拿同一個模型去測過去幾年的財報，績效看起來特別亮眼，很多時候只是因為它在訓練資料裡早就看過答案。"
+  highlights:
+    en:
+      - Catch hidden risks in AI summaries
+      - Stop backtest leakage
+      - Follow three practical workflows
+      - Run seven Python 3 labs
+    zh:
+      - 抓出 AI 摘要漏掉的警訊
+      - 避開回測的偷看答案陷阱
+      - 套用三套市場實戰流程
+      - 跑通七支 Python 3 實作腳本
+  links:
+    - label:
+        en: Paperback on Amazon
+        zh: Amazon 平裝本
+      url: https://www.amazon.com/dp/B0HX89P267
+    - label:
+        en: Kindle edition on Amazon
+        zh: Amazon Kindle 電子書
+      url: https://www.amazon.com/dp/B0HTKNN434

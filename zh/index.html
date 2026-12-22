@@ -63,10 +63,22 @@ alternate_url: /
   </div>
 </section>
 
+{% if site.data.books.size > 0 %}
+<section class="home-section book-section" id="book" aria-labelledby="book-heading">
+  <div class="shell home-section-grid">
+    <div class="home-section-heading">
+      <p class="section-label">01 / 專書</p>
+      <h2 id="book-heading">新書</h2>
+    </div>
+    {% include book-feature.html lang="zh" %}
+  </div>
+</section>
+{% endif %}
+
 <section class="home-section recent-section" aria-labelledby="recent-heading">
   <div class="shell home-section-grid">
     <div class="home-section-heading">
-      <p class="section-label">01 / 研究成果</p>
+      <p class="section-label">02 / 研究成果</p>
       <h2 id="recent-heading">近期期刊論文</h2>
       <a href="{{ '/zh/research/#publications' | relative_url }}">查看全部論著 →</a>
     </div>
@@ -85,7 +97,7 @@ alternate_url: /
 <section class="home-section funded-section" aria-labelledby="grants-heading">
   <div class="shell home-section-grid">
     <div class="home-section-heading">
-      <p class="section-label">02 / 研究計畫</p>
+      <p class="section-label">03 / 研究計畫</p>
       <h2 id="grants-heading">國科會計畫</h2>
       <p class="section-note">國家科學及技術委員會</p>
     </div>
