@@ -1,0 +1,35 @@
+{% assign lang = include.lang | default: 'en' %}
+{% for book in site.data.books %}
+  <article class="book-feature">
+    <img class="book-cover" src="{{ book.cover | relative_url }}" alt="{% if lang == 'zh' %}《{{ book.title }}》封面{% else %}Cover of {{ book.title }}{% endif %}" width="720" height="1152" loading="lazy">
+    <div class="book-copy">
+      <h3 lang="en">{{ book.title }}</h3>
+      <p class="book-subtitle" lang="en">{{ book.subtitle }}</p>
+      <p class="book-meta">{{ book.meta[lang] }}</p>
+      <p class="book-tagline">{{ book.tagline[lang] }}</p>
+      <p>{{ book.description[lang] }}</p>
+      <ul class="book-highlights">
+        {% for item in book.highlights[lang] %}<li>{{ item }}</li>{% endfor %}
+      </ul>
+      <div class="book-links">
+        {% for link in book.links %}
+          <a href="{{ link.url }}">{{ link.label[lang] }} <span aria-hidden="true">↗</span></a>
+        {% endfor %}
+      </div>
+    </div>
+  </article>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Book",
+      "name": {{ book.title | jsonify }},
+      "alternativeHeadline": {{ book.subtitle | jsonify }},
+      "author": { "@type": "Person", "name": {{ book.author | jsonify }}, "url": "{{ '/' | absolute_url }}" },
+      "inLanguage": "en",
+      "datePublished": {{ book.date_published | jsonify }},
+      "isbn": {{ book.isbn | jsonify }},
+      "image": "{{ book.cover | absolute_url }}",
+      "sameAs": [{% for link in book.links %}{{ link.url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+    }
+  </script>
+{% endfor %}

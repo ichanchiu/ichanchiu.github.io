@@ -13,6 +13,7 @@
 | `_data/profile.yml` | 姓名、職稱、學校、研究簡介、照片、電子郵件、電話、辦公室與個人連結 |
 | `_data/publications.yml` | 已出版或已接受的期刊論文 |
 | `_data/working_papers.yml` | 工作論文、投稿狀態、合著者與論文／模型／資料連結 |
+| `_data/books.yml` | 專書的書名、封面、中英文簡介與購買連結（顯示於首頁） |
 | `_data/grants.yml` | 國科會研究計畫（顯示於首頁） |
 | `_data/teaching.yml` | 授課科目與教學資源連結 |
 | `assets/images/research-signal.svg` | 首頁右側的抽象研究訊號插圖；通常不需要修改 |
