@@ -63,22 +63,10 @@ alternate_url: /zh/
   </div>
 </section>
 
-{% if site.data.books.size > 0 %}
-<section class="home-section book-section" id="book" aria-labelledby="book-heading">
-  <div class="shell home-section-grid">
-    <div class="home-section-heading">
-      <p class="section-label">01 / Books</p>
-      <h2 id="book-heading">New books</h2>
-    </div>
-    {% include book-feature.html lang="en" %}
-  </div>
-</section>
-{% endif %}
-
 <section class="home-section recent-section" aria-labelledby="recent-heading">
   <div class="shell home-section-grid">
     <div class="home-section-heading">
-      <p class="section-label">02 / Research output</p>
+      <p class="section-label">01 / Research output</p>
       <h2 id="recent-heading">Recent journal articles</h2>
       <a href="{{ '/research/#publications' | relative_url }}">All publications →</a>
     </div>
@@ -93,6 +81,18 @@ alternate_url: /zh/
     </ol>
   </div>
 </section>
+
+{% if site.data.books.size > 0 %}
+<section class="home-section book-section" id="book" aria-labelledby="book-heading">
+  <div class="shell home-section-grid">
+    <div class="home-section-heading">
+      <p class="section-label">02 / Books</p>
+      <h2 id="book-heading">New books</h2>
+    </div>
+    {% include book-feature.html lang="en" %}
+  </div>
+</section>
+{% endif %}
 
 <section class="home-section funded-section" aria-labelledby="grants-heading">
   <div class="shell home-section-grid">
