@@ -1,3 +1,37 @@
+- id: logic-thinking-in-the-ai-age
+  title: "Logic Thinking in the AI Age"
+  author: "I-Chan Chiu"
+  date_published: "2026-12-24"
+  cover: /assets/images/book-logic-thinking.webp
+  meta:
+    en: "I-Chan Chiu · 2026 · Paperback and Kindle"
+    zh: "邱翊展著 · 2026 · 英文書 · 平裝與 Kindle"
+  tagline:
+    en: "AI can write the answer for you. It cannot train your thinking for you."
+    zh: "AI 可以替你寫答案，但沒辦法替你練思考。"
+  description:
+    en: "The more fluent AI sounds, the easier it is to skip the thinking and just believe it. Judgment is like a muscle: it weakens when you stop using it. This book is an eight-chapter training program for thinking clearly in the age of AI."
+    zh: "AI 說得越流暢，人越容易跳過思考，直接相信。判斷力跟體力一樣，不練就會退步。這本書是一套 8 章的思考訓練，讓你在 AI 時代依然想得清楚、問得準、判斷得對。"
+  highlights:
+    en:
+      - Spot the weak premise in a smooth AI answer
+      - Tell coincidence from cause
+      - Test suspicious screenshots and AI voice scams
+      - Let AI do the work while you keep the decision
+    zh:
+      - 抓出 AI 答案裡偷換的前提
+      - 分清巧合與原因
+      - 查證可疑截圖與 AI 擬聲詐騙
+      - 讓 AI 替你做事，決定權留在自己手上
+  links:
+    - label:
+        en: Paperback on Amazon
+        zh: Amazon 平裝本
+      url: https://www.amazon.com/dp/B0HXL27RSQ
+    - label:
+        en: Kindle edition on Amazon
+        zh: Amazon Kindle 電子書
+      url: https://www.amazon.com/dp/B0HXKP5W6K
 - id: dont-ask-ai-tomorrows-price
   title: "Don't Ask AI Tomorrow's Price"
   subtitle: "A Guide to Financial Text Research, Filings, and Look-Ahead Bias"

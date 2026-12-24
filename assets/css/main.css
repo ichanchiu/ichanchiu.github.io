@@ -592,6 +592,16 @@ img {
   color: var(--accent-ink);
 }
 
+.book-list {
+  display: grid;
+  gap: clamp(36px, 5vw, 56px);
+}
+
+.book-feature + script + .book-feature {
+  padding-top: clamp(36px, 5vw, 56px);
+  border-top: 1px solid var(--line);
+}
+
 .book-feature {
   display: grid;
   grid-template-columns: 220px minmax(0, 1fr);
